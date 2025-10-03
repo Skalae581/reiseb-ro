@@ -1,0 +1,11 @@
+student_id,name,geschlecht,geburtsjahr,studiengang,immatrikulationsdatum,email,nationalitaet
+1,Lena Müller,div,1991,Informatik,2024-05-15,lena.müller@uni-example.de,TR
+2,Jonas Schmidt,w,1991,BWL,2020-10-05,jonas.schmidt@uni-example.de,AT
+3,Laura Schneider,w,1997,Maschinenbau,2024-05-09,laura.schneider@uni-example.de,PL
+4,Tim Fischer,div,1998,Informatik,2020-01-24,tim.fischer@uni-example.de,PL
+5,Anna Weber,m,1994,Maschinenbau,2023-04-04,anna.weber@uni-example.de,TR
+6,Felix Becker,div,2002,Psychologie,2024-01-14,felix.becker@uni-example.de,CH
+7,Sophie Wagner,div,1993,Maschinenbau,2022-11-12,sophie.wagner@uni-example.de,PL
+8,Paul Hoffmann,w,2000,Informatik,2021-08-13,paul.hoffmann@uni-example.de,DE
+9,Mia Schäfer,w,1993,Psychologie,2024-10-13,mia.schäfer@uni-example.de,DE
+10,Maximilian Koch,m,2001,Maschinenbau,2023-04-16,maximilian.koch@uni-example.de,PL
